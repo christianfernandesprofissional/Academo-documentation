@@ -1,8 +1,8 @@
-\# Documentação - Sistema de gerenciamento acadêmico Academo
+# Documentação - Sistema de gerenciamento acadêmico Academo
 
 
 
-\## Sobre o projeto
+## Sobre o projeto
 
 
 
@@ -10,63 +10,50 @@ Este projeto tem como objetivo fornecer uma plataforma web que centralize e otim
 
 
 
-\## Repositórios
+## Repositórios
 
 
 
-\- Backend:
+- Backend:
 
-\- Frontend
+- Frontend
 
-\- Documentação:
-
-
+- Documentação:
 
 
 
-\## Tecnologias principais
+## Tecnologias principais
 
 
 
 | Camada                 | Tecnologias                 |
-
 | ---------------------- | --------------------------- |
-
 | Backend                | Java 21, Spring Boot        |
-
 | Persistência           | Spring Data JPA, PostgreSQL |
-
 | Versionamento do banco | Liquibase                   |
-
 | Frontend               | Angular, TypeScript         |
-
 | Estilização            | Bootstrap                   |
-
 | Comunicação HTTP       | HttpClient do Angular       |
 
 
 
-
-
-\## Documentação técnica
-
+## Documentação técnica
 
 
 
+- [Introdução](/docs/introducao.md)
 
-\- \[Introdução](/docs/introducao.md)
+- Arquitetura
 
-\- Arquitetura
+- Backend
 
-\- Backend
+- Frontend
 
-\- Frontend
+- API REST
 
-\- API REST
+- Banco de dados
 
-\- Banco de dados
+- Execução do projeto
 
-\- Execução do projeto
-
-\- Decisões técnicas
+- Decisões técnicas
 
