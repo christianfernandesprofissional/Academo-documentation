@@ -43,7 +43,7 @@ Este projeto tem como objetivo fornecer uma plataforma web que centralize e otim
 
 - [Introdução](/docs/introducao.md)
 
-- Arquitetura
+- [Arquitetura](/docs/arquitetura.md)
 
 - Backend
 
