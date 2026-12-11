@@ -14,11 +14,13 @@ Este projeto tem como objetivo fornecer uma plataforma web que centralize e otim
 
 
 
-\- Backend: 
+\- Backend:
 
 \- Frontend
 
 \- Documentação:
+
+
 
 
 
@@ -44,11 +46,15 @@ Este projeto tem como objetivo fornecer uma plataforma web que centralize e otim
 
 
 
+
+
 \## Documentação técnica
 
 
 
-\- Introdução 
+
+
+\- \[Introdução](/docs/introducao.md)
 
 \- Arquitetura
 
@@ -58,7 +64,7 @@ Este projeto tem como objetivo fornecer uma plataforma web que centralize e otim
 
 \- API REST
 
-\- Banco de dados 
+\- Banco de dados
 
 \- Execução do projeto
 
